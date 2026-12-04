@@ -1,0 +1,14 @@
+node_modules/
+.angular/
+site/dist/
+.openai/
+.superpowers/
+.worktrees/
+# Previous portfolio has its own independent Git history.
+atlas-portfolio/
+*.log
+*.tar.gz
+.env
+.env.*
+!.env.example
+.DS_Store

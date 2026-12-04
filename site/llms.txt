@@ -1,0 +1,67 @@
+﻿# Enrique Imbernón — Portfolio
+
+Senior Software Engineer (Angular & TypeScript) with 7+ years building enterprise applications.
+Focus: Angular product engineering, microfrontends, data-intensive interfaces, performance,
+release automation and CI/CD. Based in Murcia / Alicante, Spain. Working in English daily since 2023.
+Open to EU remote roles.
+
+The site is a single-page, scroll-driven portfolio. This file summarizes it for AI crawlers;
+a machine-readable résumé is available in JSON Resume format at `https://enros7500.github.io/portfolio/portfolio.json`.
+
+## Contact
+
+- Email: e.imbernonp@gmail.com
+- LinkedIn: https://www.linkedin.com/in/eimbernon/
+- GitHub: https://github.com/enros7500
+- CV (English, PDF): https://enros7500.github.io/portfolio/downloads/enrique-imbernon-cv-en.pdf
+- CV (Spanish, PDF): https://enros7500.github.io/portfolio/downloads/enrique-imbernon-cv-es.pdf
+
+## Experience
+
+- Senior Frontend Engineer (Angular) · Archipel Academy (Blue Code Solutions) · Feb 2023–Present.
+  Enterprise SaaS, Angular microfrontends, pricing and VAT, framework upgrades, release automation,
+  AI-assisted workflows for vulnerability triage and a test-migration pilot.
+- Full Stack Developer · Getronics · Sep 2021–Feb 2023.
+  Enterprise Angular applications with C#, Entity Framework, SQL Server; Flutter Android app and
+  REST API for truck-load weighing with offline synchronisation.
+- Software Developer · Everis · Mar 2019–Sep 2021.
+  Frontend, backend and full-stack assignments; reusable web project template; PowerShell automation.
+
+## Selected professional work
+
+- Angular modernization: migrating assigned applications to new Angular versions within a
+  three-developer team; helped secure an annual upgrade window. (Angular, TypeScript)
+- Performance at scale: fixed AG Grid timeouts on views with 10,000+ rows via server-side
+  pagination and reusable reference-data caching. (AG Grid, Angular, OnPush)
+- Multi-repository releases: automated release branches, version updates and post-production
+  integration pull requests across repositories. (PowerShell, Azure Pipelines, REST APIs)
+
+## Open source projects
+
+- Suffice — local-first monthly budget planner with goal contributions, backups and recovery;
+  no account, English and Spanish.
+  Repo: https://github.com/enros7500/suffice · Demo: https://enros7500.github.io/suffice/
+- SaveDex — turns saved Instagram and YouTube videos into a searchable library of places, with
+  evidence review and a local agent that researches missing locations.
+  Repo: https://github.com/enros7500/savedex · Demo: https://enros7500.github.io/savedex/
+- SaveDex Extractor — local CPU CLI that extracts structured, evidence-backed information from
+  Instagram reels and YouTube videos using Whisper, Qwen2.5 and OCR; no cloud APIs.
+  Repo: https://github.com/enros7500/savedex-extractor
+
+## Core stack
+
+- Frontend: Angular, TypeScript, RxJS, Signals, AG Grid, microfrontends, OnPush
+- Backend & data: C#, Entity Framework, SQL Server, REST APIs
+- Delivery & automation: Azure DevOps, Azure Pipelines, PowerShell, CI/CD
+- AI-assisted engineering: local inference tooling, vulnerability triage workflows
+
+## Education and languages
+
+- Higher Technical Diploma in Multiplatform Application Development (DAM), IES Alquerías Murcia, 2017–2019.
+- UX foundations course, Interaction Design Foundation.
+- Spanish (native); English (professional working proficiency, daily since 2023).
+
+## This site
+
+Built with Angular 22 (standalone, no router), canvas-rendered visuals and vanilla scroll
+orchestration. Sitemap: https://enros7500.github.io/portfolio/sitemap.xml

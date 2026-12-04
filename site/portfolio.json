@@ -1,0 +1,200 @@
+{
+  "basics": {
+    "name": "Enrique Imbernón",
+    "label": "Senior Software Engineer · Angular & TypeScript",
+    "image": "https://enros7500.github.io/portfolio/icons/og-image.png",
+    "email": "e.imbernonp@gmail.com",
+    "website": "https://enros7500.github.io/portfolio/",
+    "summary": "Senior Software Engineer with 7+ years in enterprise software. Known for the unglamorous work that makes teams faster: shared release automation across repositories, data-intensive Angular interfaces that stay fast at 10,000+ rows, and framework upgrades delivered without stopping delivery. Working in English daily since 2023; open to EU remote roles.",
+    "location": {
+      "region": "Murcia / Alicante",
+      "countryCode": "ES"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "eimbernon",
+        "url": "https://www.linkedin.com/in/eimbernon/"
+      },
+      {
+        "network": "GitHub",
+        "username": "enros7500",
+        "url": "https://github.com/enros7500"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Archipel Academy (Blue Code Solutions)",
+      "position": "Senior Frontend Engineer (Angular)",
+      "startDate": "2023-02",
+      "summary": "Enterprise SaaS learning platform built as a shell with multiple Angular microfrontends.",
+      "highlights": [
+        "Sole Angular developer during organisational changes: made frontend decisions with external colleagues and onboarded new developers.",
+        "Built parameterised multi-repository release automation (PowerShell + Azure Pipelines + REST), replacing repetitive preparation that occupied developers for hours.",
+        "Automated post-production integration PRs into develop and main, with reviewer groups and checks that skip already-integrated changes.",
+        "Drove the business case for framework upgrades, helping secure an annual Angular update window; migrating assigned apps from Angular 18 to 22 in a three-developer team.",
+        "Led frontend for pricing, discounts and VAT: replaced per-change API requests with reactive calculations using Signals, keeping server validation on save.",
+        "Built a local Claude Code vulnerability-triage workflow (npm audit assessment against repository code, dependency overrides or documented exceptions); member of the AI Squad."
+      ]
+    },
+    {
+      "name": "Getronics",
+      "position": "Full Stack Developer",
+      "startDate": "2021-09",
+      "endDate": "2023-02",
+      "summary": "Enterprise Angular applications with C#, Entity Framework and SQL Server.",
+      "highlights": [
+        "Built a C# REST API and Flutter Android client that replaced a Windows PDA workflow for truck-load weighing, with live camera views and offline synchronisation.",
+        "Delivered and deployed features and performance improvements for enterprise Angular applications."
+      ]
+    },
+    {
+      "name": "Everis",
+      "position": "Software Developer (junior to full stack)",
+      "startDate": "2019-03",
+      "endDate": "2021-09",
+      "summary": "Frontend, backend and full-stack assignments on client projects.",
+      "highlights": [
+        "Created a reusable web project template and automated team workflows with Unix shell and PowerShell."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "IES Alquerías, Murcia",
+      "area": "Multiplatform Application Development (DAM)",
+      "studyType": "Higher Technical Diploma",
+      "startDate": "2017",
+      "endDate": "2019"
+    },
+    {
+      "institution": "Interaction Design Foundation",
+      "area": "Human-Computer Interaction: The Foundations of UX Design",
+      "studyType": "Completed course"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend",
+      "keywords": [
+        "Angular",
+        "TypeScript",
+        "RxJS",
+        "Signals",
+        "Microfrontends",
+        "AG Grid",
+        "OnPush",
+        "Storybook"
+      ]
+    },
+    {
+      "name": "Delivery & tooling",
+      "keywords": [
+        "Azure DevOps",
+        "Azure Pipelines",
+        "CI/CD",
+        "PowerShell",
+        "REST APIs",
+        "Git",
+        "Unix shell"
+      ]
+    },
+    {
+      "name": "Backend & data",
+      "keywords": [
+        "C#/.NET",
+        "Entity Framework",
+        "SQL Server",
+        "REST API development"
+      ]
+    },
+    {
+      "name": "AI-assisted engineering",
+      "keywords": [
+        "Claude Code",
+        "custom skills",
+        "subagents",
+        "MCP integrations"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "Professional working proficiency (daily since 2023)"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Suffice",
+      "description": "Local-first monthly budget planner: allocate savings, register goal contributions and see progress. No account, built for WCAG 2.2 AA.",
+      "highlights": [
+        "English and Spanish, EUR, with backup export, confirmed restore and recovery for corrupt data.",
+        "Ships an accessibility status document and a fictional-data demo that uses the real app logic."
+      ],
+      "keywords": [
+        "React",
+        "TypeScript",
+        "Node",
+        "WCAG 2.2 AA"
+      ],
+      "roles": [
+        "Author"
+      ],
+      "url": "https://enros7500.github.io/suffice/",
+      "repository": "https://github.com/enros7500/suffice"
+    },
+    {
+      "name": "SaveDex",
+      "description": "Turns saved Instagram and YouTube videos into a searchable library of places, with evidence review and a local agent that researches missing locations.",
+      "highlights": [
+        "Public demo is an isolated simulation on GitHub Pages: fixed sample data, no real processing — clearly labelled.",
+        "Local app keeps extractor evidence and review reasons attached to every place."
+      ],
+      "keywords": [
+        "TypeScript",
+        "Node",
+        "SQLite",
+        "Local AI agent"
+      ],
+      "roles": [
+        "Author"
+      ],
+      "url": "https://enros7500.github.io/savedex/",
+      "repository": "https://github.com/enros7500/savedex"
+    },
+    {
+      "name": "SaveDex Extractor",
+      "description": "Local CPU command-line tool that extracts structured, evidence-backed information from Instagram reels and YouTube videos — no cloud APIs.",
+      "highlights": [
+        "Output contract distinguishes success, partial and error, and preserves evidence, coverage, unknown values and extraction gaps instead of guessing.",
+        "Local inference: faster-whisper medium on CPU, Qwen2.5 3B via Ollama, bundled OCR; MIT licensed, CI on GitHub Actions."
+      ],
+      "keywords": [
+        "Python",
+        "Local AI (STT, LLM)",
+        "faster-whisper",
+        "Qwen2.5",
+        "OCR"
+      ],
+      "roles": [
+        "Author"
+      ],
+      "repository": "https://github.com/enros7500/savedex-extractor"
+    }
+  ],
+  "meta": {
+    "canonical": "https://enros7500.github.io/portfolio/portfolio.json",
+    "version": "2026-12-04",
+    "lastModified": "2026-12-04",
+    "theme": {
+      "url": "https://enros7500.github.io/portfolio/",
+      "llms": "https://enros7500.github.io/portfolio/llms.txt"
+    }
+  }
+}

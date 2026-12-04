@@ -1,0 +1,12 @@
+"classic Tron lightcycle" by MartinsUpitis
+https://sketchfab.com/3d-models/classic-tron-lightcycle-zFl9h8hMcmIR7HvXtOCgNkp4lun
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Adapted for this portfolio: uniformly normalized coordinates, cyan/amber/blue
+materials, Canvas projection, transparent stills and animated WebP turntable.
+The original model geometry is retained. No endorsement by the author is implied.
+Original source SHA-256:
+6c9c77f1323740be279686db4f88a90966c5dd7a96c754a9527ca515bb1a0e2d
+
+TRON is a Disney property. This attribution covers the artist's model license.

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "projects": {
+    "portfolio": {
+      "projectType": "application",
+      "root": "",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "main.ts",
+            "index": "index.html",
+            "tsConfig": "tsconfig.json",
+            "assets": [
+              { "glob": "favicon.*", "input": "icons", "output": "icons" },
+              { "glob": "*.pdf", "input": "downloads", "output": "downloads" },
+              { "glob": "*.png", "input": "shots", "output": "shots" },
+              { "glob": "top.webp", "input": "lightcycle", "output": "lightcycle" },
+              { "glob": "CREDITS.txt", "input": "lightcycle", "output": "lightcycle" },
+              { "glob": "robots.txt", "input": ".", "output": "." },
+              { "glob": "sitemap.xml", "input": ".", "output": "." },
+              { "glob": "llms.txt", "input": ".", "output": "." },
+              { "glob": "portfolio.json", "input": ".", "output": "." },
+              { "glob": "og-image.png", "input": "icons", "output": "icons" }
+            ],
+            "styles": [
+              "styles.css"
+            ]
+          }
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "options": {
+            "buildTarget": "demo:build"
+          }
+        }
+      }
+    }
+  },
+  "cli": {
+    "analytics": false
+  }
+}
